@@ -12,7 +12,9 @@
   display: flex;
   align-items: center;
 }
-
+.listType {
+  list-style-type: none;
+}
 .website-logo {
   width: 100px;
   height: auto;
