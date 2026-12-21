@@ -34,7 +34,7 @@ const Header = props => {
         </ul>
       </div>
       <div className="logout-container">
-        <li>
+        <li className="listType">
           <button type="button" className="logout-button" onClick={logOutBtn}>
             Logout
           </button>
