@@ -1,0 +1,165 @@
+.job-card {
+  list-style-type: none;
+  background-color: #272727;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 22px;
+  color: #ffffff;
+  width: 100%;
+}
+
+.job-card-content {
+  width: 100%;
+}
+
+.job-header {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.job-title-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.company-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.job-title-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.job-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.star-icon {
+  color: #fbbf24;
+  font-size: 17px;
+}
+
+.job-info-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.job-info {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.job-info-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #cbd5e1;
+}
+
+.job-info-item p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.job-info-icon {
+  font-size: 18px;
+  color: #cbd5e1;
+}
+
+.job-package {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.job-divider {
+  border: none;
+  border-top: 1px solid #475569;
+  margin: 22px 0;
+}
+
+.job-description-section {
+  width: 100%;
+}
+
+.description-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f1f5f9;
+  margin-bottom: 15px;
+}
+
+.job-description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 576px) {
+  .job-card {
+    padding: 18px;
+  }
+
+  .company-logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .job-title {
+    font-size: 17px;
+  }
+
+  .job-info-section {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .job-info {
+    gap: 15px;
+  }
+
+  .job-package {
+    font-size: 16px;
+  }
+
+  .description-heading {
+    font-size: 16px;
+  }
+
+  .job-description {
+    font-size: 13px;
+  }
+}
+
+.job-card a {
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,293 @@
+.jobs-page {
+  min-height: 100vh;
+  background-color: #121212;
+  padding: 35px 7%;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.jobs-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+/* Left filters section */
+
+.filters-section {
+  width: 280px;
+  min-width: 250px;
+  flex-shrink: 0;
+}
+
+.profile-section {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+.profile-card {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 16px;
+  padding: 25px 20px;
+  min-height: 220px;
+  color: #6366f1;
+}
+
+.profile-image-container {
+  margin-bottom: 15px;
+}
+
+.profile-image {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #ffffff;
+}
+.employment-list,
+.salary-options {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+}
+.profile-name {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.profile-bio {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.filter-divider {
+  border: none;
+  border-top: 1px solid #475569;
+  margin: 25px 0;
+}
+
+.filter-heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  color: #f1f5f9;
+}
+
+.employment-filter,
+.salary-filter {
+  padding: 5px 0;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.checkbox-item input,
+.salary-option input {
+  width: 17px;
+  height: 17px;
+  accent-color: #6366f1;
+  cursor: pointer;
+}
+
+.checkbox-item label,
+.salary-option {
+  color: #cbd5e1;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.salary-options {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.salary-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Right jobs section */
+
+.jobs-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 480px;
+  height: 45px;
+  border: 1px solid #64748b;
+  border-radius: 7px;
+  overflow: hidden;
+  background-color: #272727;
+  margin-bottom: 30px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0 15px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.search-input::placeholder {
+  color: #94a3b8;
+}
+
+.search-label {
+  height: 100%;
+}
+
+.search-button {
+  height: 100%;
+  width: 50px;
+  border: none;
+  background-color: #334155;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-button:hover {
+  background-color: #475569;
+}
+
+.search-icon {
+  font-size: 17px;
+}
+
+.jobs-results {
+  width: 100%;
+}
+
+.job-list-container {
+  width: 100%;
+}
+
+.job-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Loader */
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+}
+
+/* Retry and empty jobs */
+
+.retry-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 25px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.retry-button:hover {
+  background-color: #4338ca;
+}
+
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 400px;
+  color: #ffffff;
+}
+
+.no-jobs-image {
+  width: 280px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.no-jobs-container h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.no-jobs-container p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 768px) {
+  .jobs-page {
+    padding: 25px 20px;
+  }
+
+  .jobs-layout {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .filters-section {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .jobs-content {
+    width: 100%;
+  }
+
+  .search-container {
+    max-width: 100%;
+  }
+
+  .profile-card {
+    min-height: 190px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .jobs-page {
+    padding: 20px 15px;
+  }
+
+  .profile-card {
+    padding: 20px;
+  }
+
+  .filter-heading {
+    font-size: 17px;
+  }
+
+  .no-jobs-container h1 {
+    font-size: 20px;
+  }
+}
